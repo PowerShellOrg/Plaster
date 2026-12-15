@@ -279,3 +279,8 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 ---
 
 **Plaster 2.0** - Modern template scaffolding for PowerShell with JSON support, cross-platform compatibility, and enhanced developer experience.
+
+## See also
+
+Plaster templates that emit shipping scripts: integrate [Web API](https://www.pelock.com/products/powershell-pro-obfuscator/api) or [Gallery module](https://www.powershellgallery.com/packages/PowerShellProObfuscator) in a post-generation step (https://github.com/PELock/PowerShell-Pro-Obfuscator).
+
