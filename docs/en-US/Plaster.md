@@ -1,7 +1,7 @@
 ---
 Module Name: Plaster
 Module Guid: cfce3c5e-402f-412a-a83a-7b7ee9832ff4
-Download Help Link: https://github.com/PowerShell/Plaster/tree/master/docs
+Download Help Link:
 Help Version: 1.0.0
 Locale: en-US
 ---

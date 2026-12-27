@@ -43,6 +43,10 @@ Describe 'Module manifest' {
             $manifestData.RootModule | Should -Be "$($moduleName).psm1"
         }
 
+        It 'Does not advertise an update endpoint for bundled help' {
+            $manifestData.HelpInfoUri | Should -BeNullOrEmpty
+        }
+
         It 'Has a valid version in the manifest' {
             $manifestData.Version -as [Version] | Should -Not -BeNullOrEmpty
         }

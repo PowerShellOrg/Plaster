@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Removed the invalid `HelpInfoURI` that sent `Save-Help` and `Update-Help`
+  to a GitHub documentation page. Help remains bundled with the module
+  ([#479](https://github.com/PowerShellOrg/Plaster/issues/479)).
+
 ## [2.1.5] - 2026-09-19
 
 ### Fixed

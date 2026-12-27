@@ -237,9 +237,14 @@ The `examples` directory contains comprehensive examples:
 
 ## Documentation
 
-- **Getting Started**: `Get-Help about_Plaster`
+Plaster ships help with the module. Use `Get-Help` to read it locally and
+update Plaster to get newer help. Explicitly targeting Plaster with
+`Save-Help` or `Update-Help` reports `HelpInfoUriNotFound` because Plaster
+does not publish a separate help download.
+
+- **Getting Started**: `Get-Help about_Plaster.help`
 - **Creating XML Manifests**: `Get-Help about_Plaster_CreatingAManifest`
-- **Creating JSON Manifests**: `Get-Help about_Plaster_CreatingJsonManifest`
+- **Creating JSON Manifests**: [JSON Manifest Example](#json-manifest-example)
 - **Cmdlet Reference**: `Get-Help Invoke-Plaster`, `Get-Help New-PlasterManifest`
 
 ## Editor Integration
